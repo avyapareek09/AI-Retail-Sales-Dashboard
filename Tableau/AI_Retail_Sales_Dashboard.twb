@@ -1,0 +1,2302 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0226.1626                               -->
+<workbook original-version='18.1' source-build='2026.1.0 (20261.26.0226.1626)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <repository-location id='AI_Retail_Sales_Dashboard_twb' path='/workbooks' revision='1.0' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Sample - Superstore for Tableau 9.x versions' inline='true' name='federated.1x4i5m703wh57z1a4sk8309vz3ro' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Sample - Superstore for Tableau 9.x versions' name='textscan.0klsp8s1tum74c1cx8heg02xpk7r'>
+            <connection class='textscan' directory='C:/Users/LENOVO/Desktop/AI-Retail-Sales-Dashboard' filename='Sample - Superstore for Tableau 9.x versions.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0klsp8s1tum74c1cx8heg02xpk7r' name='Sample - Superstore for Tableau 9.x versions.csv' table='[Sample - Superstore for Tableau 9.x versions#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='integer' name='Row ID' ordinal='0' />
+            <column datatype='string' name='Order ID' ordinal='1' />
+            <column datatype='date' name='Order Date' ordinal='2' />
+            <column datatype='date' name='Ship Date' ordinal='3' />
+            <column datatype='string' name='Ship Mode' ordinal='4' />
+            <column datatype='string' name='Customer ID' ordinal='5' />
+            <column datatype='string' name='Customer Name' ordinal='6' />
+            <column datatype='string' name='Segment' ordinal='7' />
+            <column datatype='string' name='Country' ordinal='8' />
+            <column datatype='string' name='City' ordinal='9' />
+            <column datatype='string' name='State' ordinal='10' />
+            <column datatype='integer' name='Postal Code' ordinal='11' />
+            <column datatype='string' name='Region' ordinal='12' />
+            <column datatype='string' name='Product ID' ordinal='13' />
+            <column datatype='string' name='Category' ordinal='14' />
+            <column datatype='string' name='Sub-Category' ordinal='15' />
+            <column datatype='string' name='Product Name' ordinal='16' />
+            <column datatype='real' name='Sales' ordinal='17' />
+            <column datatype='integer' name='Quantity' ordinal='18' />
+            <column datatype='real' name='Discount' ordinal='19' />
+            <column datatype='real' name='Profit' ordinal='20' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Row ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Row ID]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Row ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Order ID</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Order ID]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Order ID</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Order Date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[Order Date]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Order Date</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Ship Date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[Ship Date]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Ship Date</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Ship Mode</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Ship Mode]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Ship Mode</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Customer ID</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Customer ID]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Customer ID</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Customer Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Customer Name]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Customer Name</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Segment</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Segment]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Segment</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Country</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Country]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Country</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>City</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[City]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>City</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>State</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[State]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>State</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Postal Code</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Postal Code]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Postal Code</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Product ID</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Product ID]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Product ID</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Category</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Category]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Category</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sub-Category</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Sub-Category]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Sub-Category</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Product Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Product Name]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Product Name</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Sales]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Sales</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Quantity</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Quantity]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Quantity</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Discount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Discount]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Discount</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Profit</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Profit]</local-name>
+            <parent-name>[Sample - Superstore for Tableau 9.x versions.csv]</parent-name>
+            <remote-alias>Profit</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column aggregation='Sum' datatype='integer' default-format='*00000' name='[Postal Code]' role='dimension' semantic-role='[ZipCode].[Name]' type='ordinal' />
+      <column datatype='integer' name='[Row ID]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Sample - Superstore for Tableau 9.x versions.csv' datatype='table' name='[__tableau_internal_object_id__].[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/LENOVO/AppData/Local/Temp/TableauTemp/#TableauTemp_1514skk1pfvzms1ek6bz911oct3k.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='07/21/2026 12:30:03 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Row ID</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Row ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Row ID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9994</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Order ID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Order ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Order ID</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3173</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Order Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Order Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Order Date</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1392</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Ship Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Ship Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Ship Date</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1487</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Ship Mode</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Ship Mode]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Ship Mode</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Customer ID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Customer ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Customer ID</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1048</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Customer Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Customer Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Customer Name</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1048</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Segment</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Segment]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Segment</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Country</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>City</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[City]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>City</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>500</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>State</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[State]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>State</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>51</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Postal Code</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Postal Code]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Postal Code</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>610</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Region</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Product ID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Product ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Product ID</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2051</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Category</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Sub-Category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Sub-Category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Sub-Category</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>17</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Product Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Product Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Product Name</remote-alias>
+              <ordinal>16</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2019</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Sales</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Sales]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Sales</remote-alias>
+              <ordinal>17</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3411</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Quantity</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Quantity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Quantity</remote-alias>
+              <ordinal>18</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Discount</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Discount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Discount</remote-alias>
+              <ordinal>19</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>11</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Profit</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Profit]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Profit</remote-alias>
+              <ordinal>20</ordinal>
+              <family>Sample - Superstore for Tableau 9.x versions.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3784</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Sample - Superstore for Tableau 9.x versions.csv' id='Sample - Superstore for Tableau 9.x versions.csv_DCF3C6F8F02A479FBA47779DD754A0F3'>
+            <properties context=''>
+              <relation connection='textscan.0klsp8s1tum74c1cx8heg02xpk7r' name='Sample - Superstore for Tableau 9.x versions.csv' table='[Sample - Superstore for Tableau 9.x versions#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='Row ID' ordinal='0' />
+                  <column datatype='string' name='Order ID' ordinal='1' />
+                  <column datatype='date' name='Order Date' ordinal='2' />
+                  <column datatype='date' name='Ship Date' ordinal='3' />
+                  <column datatype='string' name='Ship Mode' ordinal='4' />
+                  <column datatype='string' name='Customer ID' ordinal='5' />
+                  <column datatype='string' name='Customer Name' ordinal='6' />
+                  <column datatype='string' name='Segment' ordinal='7' />
+                  <column datatype='string' name='Country' ordinal='8' />
+                  <column datatype='string' name='City' ordinal='9' />
+                  <column datatype='string' name='State' ordinal='10' />
+                  <column datatype='integer' name='Postal Code' ordinal='11' />
+                  <column datatype='string' name='Region' ordinal='12' />
+                  <column datatype='string' name='Product ID' ordinal='13' />
+                  <column datatype='string' name='Category' ordinal='14' />
+                  <column datatype='string' name='Sub-Category' ordinal='15' />
+                  <column datatype='string' name='Product Name' ordinal='16' />
+                  <column datatype='real' name='Sales' ordinal='17' />
+                  <column datatype='integer' name='Quantity' ordinal='18' />
+                  <column datatype='real' name='Discount' ordinal='19' />
+                  <column datatype='real' name='Profit' ordinal='20' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions brushing-enabled='false' />
+  <worksheets>
+    <worksheet name='Monthly Sales Trend'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sample - Superstore for Tableau 9.x versions' name='federated.1x4i5m703wh57z1a4sk8309vz3ro' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1x4i5m703wh57z1a4sk8309vz3ro'>
+            <column datatype='date' name='[Order Date]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[Quantity]' role='measure' type='quantitative' />
+            <column-instance column='[Order Date]' derivation='Month' name='[mn:Order Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Quantity]' derivation='Sum' name='[sum:Quantity:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1x4i5m703wh57z1a4sk8309vz3ro].[sum:Quantity:qk]' field-type='quantitative' max='7578' min='-2722' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='height-header' value='18' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[sum:Quantity:qk]</rows>
+        <cols>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[mn:Order Date:ok]</cols>
+      </table>
+      <simple-id uuid='{4DF54B5D-4117-486C-A310-B10C3D789BED}' />
+    </worksheet>
+    <worksheet name='Profit by Region'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sample - Superstore for Tableau 9.x versions' name='federated.1x4i5m703wh57z1a4sk8309vz3ro' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1x4i5m703wh57z1a4sk8309vz3ro'>
+            <column datatype='real' name='[Profit]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Profit]' derivation='Sum' name='[sum:Profit:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Region:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1x4i5m703wh57z1a4sk8309vz3ro].[sum:Profit:qk]' shelf='columns' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1x4i5m703wh57z1a4sk8309vz3ro].[sum:Profit:qk]' field-type='quantitative' max='114012.83007680954' min='-59496.345010629731' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[sum:Profit:qk]</rows>
+        <cols>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Region:nk]</cols>
+      </table>
+      <simple-id uuid='{8F4DBCDC-9002-417E-8AFA-19CF26E4C078}' />
+    </worksheet>
+    <worksheet name='Sales by Category'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sample - Superstore for Tableau 9.x versions' name='federated.1x4i5m703wh57z1a4sk8309vz3ro' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1x4i5m703wh57z1a4sk8309vz3ro'>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sales]' role='measure' type='quantitative' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sales]' derivation='Sum' name='[sum:Sales:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Category:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1x4i5m703wh57z1a4sk8309vz3ro].[sum:Sales:qk]' shelf='columns' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Category:nk]' value='59' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[sum:Sales:qk]</rows>
+        <cols>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Category:nk]</cols>
+      </table>
+      <simple-id uuid='{BD9D5452-9043-4B99-AD3D-90ECE3FA98D0}' />
+    </worksheet>
+    <worksheet name='Sales by Region'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sample - Superstore for Tableau 9.x versions' name='federated.1x4i5m703wh57z1a4sk8309vz3ro' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1x4i5m703wh57z1a4sk8309vz3ro'>
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sales]' role='measure' type='quantitative' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sales]' derivation='Sum' name='[sum:Sales:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Region:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1x4i5m703wh57z1a4sk8309vz3ro].[sum:Sales:qk]' shelf='columns' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[sum:Sales:qk]</rows>
+        <cols>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Region:nk]</cols>
+      </table>
+      <simple-id uuid='{E6A6AAFB-0018-40F3-9468-AD372B5B1796}' />
+    </worksheet>
+    <worksheet name='Top 10 Products'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sample - Superstore for Tableau 9.x versions' name='federated.1x4i5m703wh57z1a4sk8309vz3ro' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1x4i5m703wh57z1a4sk8309vz3ro'>
+            <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sales]' role='measure' type='quantitative' />
+            <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sales]' derivation='Sum' name='[sum:Sales:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Product Name:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([Sales])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:Product Name:nk]' user:ui-manual-selection='true' user:ui-manual-selection-all-when-empty='true' user:ui-manual-selection-is-empty='true' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Product Name:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1x4i5m703wh57z1a4sk8309vz3ro].[sum:Sales:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Product Name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1x4i5m703wh57z1a4sk8309vz3ro].[sum:Sales:qk]' field-type='quantitative' max='73994.152513863839' min='-5857.4698571721092' range-type='fixed' scope='cols' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Product Name:nk]</rows>
+        <cols>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[sum:Sales:qk]</cols>
+      </table>
+      <simple-id uuid='{CFC89943-5E8F-436D-AAF6-14FF7A9235B3}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='AI Retail Sales Dashboard'>
+      <style />
+      <size maxheight='860' maxwidth='1200' minheight='860' minwidth='100' sizing-mode='range' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='69758' id='18' is-fixed='true' type-v2='layout-basic' w='42802' x='56531' y='930'>
+            <zone h='34070' id='11' param='vert' type-v2='layout-flow' w='42802' x='56531' y='930'>
+              <zone h='5814' id='12' type-v2='title' w='42802' x='56531' y='930'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='28256' id='14' name='Sales by Region' w='42802' x='56531' y='6744'>
+                <layout-cache minheight='195' type-h='scalable' type-w='fixed' />
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone h='35688' id='19' param='vert' type-v2='layout-flow' w='42802' x='56531' y='35000'>
+              <zone fixed-size='358' h='35688' id='16' is-fixed='true' name='Top 10 Products' w='42802' x='56531' y='35000'>
+                <layout-cache type-h='fixed' type-w='fixed' />
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='34099' id='13' name='Sales by Category' w='55864' x='667' y='930'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='35659' id='15' name='Profit by Region' w='55864' x='667' y='35029'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='28382' id='17' name='Monthly Sales Trend' w='98666' x='667' y='70688'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1450' minheight='1450' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='23' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98140' id='22' param='vert' type-v2='layout-flow' w='98666' x='667' y='930'>
+                <zone h='5814' id='12' type-v2='title' w='42802' x='56531' y='930'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='34099' id='13' is-fixed='true' name='Sales by Category' w='55864' x='667' y='930'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='235' h='28256' id='14' is-fixed='true' name='Sales by Region' w='42802' x='56531' y='6744'>
+                  <layout-cache minheight='195' type-h='scalable' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='35688' id='16' is-fixed='true' name='Top 10 Products' w='42802' x='56531' y='35000'>
+                  <layout-cache type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='35659' id='15' is-fixed='true' name='Profit by Region' w='55864' x='667' y='35029'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='236' h='28382' id='17' is-fixed='true' name='Monthly Sales Trend' w='98666' x='667' y='70688'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{15354B5E-38B0-4D8D-9713-4C74684D96B7}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Sales by Category'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='fit-height' />
+        <selection-collection>
+          <tuple-selection>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Category:nk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[sum:Sales:qk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Category:nk]</field>
+                  <field>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[sum:Sales:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;Office Supplies&quot;</value>
+                <value>719047.03199999954</value>
+              </tuple>
+            </tuple-reference>
+          </tuple-selection>
+        </selection-collection>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Category:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{EB75F3AF-BBB5-4710-AA30-74535E3B072D}' />
+    </window>
+    <window class='worksheet' name='Profit by Region'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Region:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{0A0CEF2A-E3C8-4F63-91A8-C1528E2B2748}' />
+    </window>
+    <window class='worksheet' name='Sales by Region'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Region:nk]</field>
+            <field>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Sales:qk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{CEDBE1EC-AF8A-4954-9532-0AE33107A459}' />
+    </window>
+    <window class='worksheet' name='Top 10 Products'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[none:Product Name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{21637353-8C25-432E-AE4C-9076EED10C5D}' />
+    </window>
+    <window class='worksheet' name='Monthly Sales Trend'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1x4i5m703wh57z1a4sk8309vz3ro].[yr:Order Date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{B8A32A6B-223A-459B-97EF-22C8F044CC02}' />
+    </window>
+    <window class='dashboard' maximized='true' name='AI Retail Sales Dashboard'>
+      <viewpoints>
+        <viewpoint name='Monthly Sales Trend'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Profit by Region'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sales by Category'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sales by Region'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Top 10 Products' />
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{1C89A90C-A462-49F0-A2CF-4DB6D2497FB8}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='AI Retail Sales Dashboard' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Monthly Sales Trend' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Profit by Region' width='192'>
+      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
+      rkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Sales by Category' width='192'>
+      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
+      Wj6AZg0AAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Sales by Region' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Top 10 Products' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>

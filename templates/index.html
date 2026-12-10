@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Retail Sales Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        📊 AI Retail Sales Dashboard
+    </div>
+
+    <ul class="nav-links">
+
+        <li><a href="#">Home</a></li>
+
+        <li><a href="#features">Features</a></li>
+
+        <li><a href="#dashboard">Dashboard</a></li>
+
+        <li><a href="#tech">Tech Stack</a></li>
+
+        <li><a href="#about">About</a></li>
+
+        <li>
+            <a href="https://github.com/" target="_blank">
+                GitHub
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <h1>📊 AI Retail Sales Dashboard</h1>
+
+    <p>
+        Retail Sales Analytics using Python, MySQL, SQL, Tableau & Flask
+    </p>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <h2>Transforming Retail Data into Business Insights</h2>
+
+    <p>
+
+        This project analyzes retail sales data to uncover valuable insights
+        using Python, MySQL, SQL queries, Tableau dashboards, and business
+        intelligence techniques.
+
+    </p>
+
+    <div class="hero-buttons">
+
+        <a href="#dashboard" class="btn">
+            View Dashboard
+        </a>
+
+        <a href="https://github.com/avyapareek09" target="_blank" class="btn secondary-btn">
+            View GitHub
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ================= KPI ================= -->
+
+<section class="kpi-section">
+
+    <div class="kpi-card">
+
+        <h3>$2.30M</h3>
+
+        <p>Total Sales</p>
+
+    </div>
+
+    <div class="kpi-card">
+
+        <h3>$286K</h3>
+
+        <p>Total Profit</p>
+
+    </div>
+
+    <div class="kpi-card">
+
+        <h3>9,994</h3>
+
+        <p>Orders</p>
+
+    </div>
+
+    <div class="kpi-card">
+
+        <h3>4</h3>
+
+        <p>Regions</p>
+
+    </div>
+
+</section>
+
+<!-- ================= FEATURES ================= -->
+
+<section id="features" class="cards">
+
+    <div class="card">
+
+        <h3>💰 Sales Analysis</h3>
+
+        <p>
+            Analyze sales performance across categories,
+            states and customer segments.
+        </p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>📈 Profit Insights</h3>
+
+        <p>
+            Understand profitability trends and identify
+            high-performing regions.
+        </p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>🛒 Top Products</h3>
+
+        <p>
+            Discover the highest-selling products
+            using SQL queries and Tableau.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= DASHBOARD ================= -->
+
+<section id="dashboard" class="dashboard">
+
+    <h2>Dashboard Preview</h2>
+
+    <p>
+        Interactive Tableau Dashboard
+    </p>
+
+    <img
+        src="{{ url_for('static', filename='images/dashboard.png') }}"
+        alt="Dashboard Preview">
+
+</section>
+
+<!-- ================= TECH STACK ================= -->
+
+<section id="tech" class="tech">
+
+    <h2>Technology Stack</h2>
+
+    <div class="tech-list">
+
+        <span>Python</span>
+
+        <span>MySQL</span>
+
+        <span>SQL</span>
+
+        <span>Tableau</span>
+
+        <span>Flask</span>
+
+        <span>Pandas</span>
+
+        <span>HTML</span>
+
+        <span>CSS</span>
+
+    </div>
+
+</section>
+<!-- ================= BUSINESS INSIGHTS ================= -->
+
+<section class="insights">
+
+    <h2>📊 Business Insights</h2>
+
+    <div class="insight-container">
+
+        <div class="insight-box">
+            <h3>💰 Highest Sales</h3>
+            <p>Technology category generated the highest sales among all categories.</p>
+        </div>
+
+        <div class="insight-box">
+            <h3>📈 Best Region</h3>
+            <p>The West region recorded the highest overall profit.</p>
+        </div>
+
+        <div class="insight-box">
+            <h3>🛒 Top Products</h3>
+            <p>A small number of products contributed a significant share of total revenue.</p>
+        </div>
+
+        <div class="insight-box">
+            <h3>📅 Monthly Trend</h3>
+            <p>Sales fluctuate throughout the year, showing seasonal demand patterns.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="about">
+
+    <h2>About this Project</h2>
+
+    <p>
+
+        This project demonstrates an end-to-end retail sales analytics
+        workflow. Data is imported into MySQL using Python,
+        analyzed using SQL queries, and visualized through Tableau
+        dashboards to generate meaningful business insights.
+
+    </p>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <h3>AI Retail Sales Dashboard</h3>
+
+    <p>Developed by <strong>Avya Pareek</strong></p>
+
+    <p>
+        Python • MySQL • SQL • Tableau • Flask
+    </p>
+
+    <p>
+        © 2026 All Rights Reserved
+    </p>
+
+</footer>
+
+</body>
+
+</html>

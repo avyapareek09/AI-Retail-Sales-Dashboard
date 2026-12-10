@@ -1,0 +1,23 @@
+-- Total Sales by Category
+SELECT Category, ROUND(SUM(Sales), 2) AS Total_Sales
+FROM orders
+GROUP BY Category;
+
+-- Profit by Region
+SELECT Region, ROUND(SUM(Profit), 2) AS Total_Profit
+FROM orders
+GROUP BY Region;
+
+-- Top 10 Products
+SELECT `Product Name`, ROUND(SUM(Sales), 2) AS Total_Sales
+FROM orders
+GROUP BY `Product Name`
+ORDER BY Total_Sales DESC
+LIMIT 10;
+
+-- Monthly Sales
+SELECT DATE_FORMAT(`Order Date`, '%Y-%m') AS Month,
+       ROUND(SUM(Sales), 2) AS Total_Sales
+FROM orders
+GROUP BY Month
+ORDER BY Month;
